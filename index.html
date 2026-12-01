@@ -3,78 +3,114 @@
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
-  <meta name="description" content="Privacy policy for Wiredstar and PinPilot AI.">
-  <title>Privacy Policy | Wiredstar</title>
+  <meta name="description" content="Wiredstar shares smart gadgets, desk setup inspiration, room upgrades and practical productivity accessories.">
+  <meta name="theme-color" content="#142b25">
+  <title>Wiredstar | Upgrade smart. Spend less.</title>
   <style>
-    :root{color-scheme:light;--ink:#17211d;--muted:#5e6d65;--accent:#28664f;--paper:#f5f7f4;--line:#dfe7e1}
-    *{box-sizing:border-box}body{margin:0;background:var(--paper);color:var(--ink);font:16px/1.7 system-ui,-apple-system,Segoe UI,Roboto,sans-serif}
-    header{background:#173c30;color:white;padding:48px 22px}header .wrap,main,.foot{max-width:860px;margin:auto}
-    .eyebrow{text-transform:uppercase;letter-spacing:.12em;font-size:.78rem;color:#c2d9cd;font-weight:700}
-    h1{font-size:clamp(2rem,5vw,3.2rem);line-height:1.12;margin:.45rem 0}
-    header p{max-width:650px;color:#e0ebe4;margin:.8rem 0 0}
-    main{background:white;margin:28px auto;padding:clamp(22px,5vw,48px);border:1px solid var(--line);border-radius:18px}
-    h2{font-size:1.23rem;margin:2rem 0 .5rem;color:#214c3b}h2:first-child{margin-top:0}
-    p,li{color:#34423a}a{color:var(--accent);overflow-wrap:anywhere}
-    .notice{padding:14px 16px;background:#eff6f1;border-left:4px solid var(--accent);border-radius:6px;color:#344b3e}
-    footer{padding:22px;color:var(--muted);text-align:center;font-size:.9rem}
-    ul{padding-left:1.3rem}
+    :root{--ink:#17231f;--muted:#63716b;--green:#173c30;--mint:#dcebe2;--paper:#f5f7f4;--line:#e1e8e2;--white:#fff}
+    *{box-sizing:border-box}
+    html{scroll-behavior:smooth}
+    body{margin:0;background:var(--paper);color:var(--ink);font:16px/1.65 system-ui,-apple-system,Segoe UI,Roboto,sans-serif}
+    a{color:inherit}
+    .wrap{width:min(1080px,calc(100% - 40px));margin:auto}
+    header{background:var(--green);color:#fff}
+    nav{height:76px;display:flex;align-items:center;justify-content:space-between;gap:20px}
+    .brand{font-size:1.25rem;font-weight:850;letter-spacing:.13em;text-decoration:none}
+    .navlinks{display:flex;gap:24px;font-size:.93rem}
+    .navlinks a{text-decoration:none;color:#e3eee7}
+    .hero{padding:78px 0 88px;display:grid;grid-template-columns:1.12fr .88fr;gap:46px;align-items:center}
+    .eyebrow{text-transform:uppercase;letter-spacing:.16em;font-size:.76rem;font-weight:750;color:#b9d5c6}
+    h1{font-size:clamp(2.7rem,6vw,5.2rem);line-height:1.02;letter-spacing:-.055em;margin:18px 0}
+    .hero p{max-width:590px;color:#dce8e0;font-size:1.12rem}
+    .button{display:inline-block;margin-top:18px;padding:12px 19px;border-radius:999px;background:#e5f0e8;color:#173c30;text-decoration:none;font-weight:750}
+    .visual{min-height:330px;border-radius:28px;background:linear-gradient(145deg,#dce9df,#9bb8a5);padding:24px;display:flex;align-items:end;overflow:hidden}
+    .visual-card{width:100%;background:rgba(255,255,255,.82);backdrop-filter:blur(8px);border:1px solid rgba(255,255,255,.8);border-radius:18px;padding:22px}
+    .visual-card strong{font-size:1.1rem}
+    .visual-card p{margin:6px 0 0;color:#52635a;font-size:.94rem}
+    main{padding:66px 0}
+    .section-label{color:#387158;text-transform:uppercase;letter-spacing:.14em;font-size:.75rem;font-weight:800}
+    h2{font-size:clamp(2rem,4vw,3rem);line-height:1.12;letter-spacing:-.04em;margin:10px 0 14px}
+    .intro{max-width:690px;color:var(--muted);font-size:1.05rem}
+    .grid{display:grid;grid-template-columns:repeat(4,1fr);gap:14px;margin-top:32px}
+    .tile{background:var(--white);border:1px solid var(--line);border-radius:18px;padding:22px;min-height:168px}
+    .tile .num{font-size:.78rem;color:#5b8b70;font-weight:800;letter-spacing:.1em}
+    .tile h3{margin:13px 0 7px;font-size:1.08rem}
+    .tile p{margin:0;color:var(--muted);font-size:.92rem}
+    .about{margin-top:62px;padding:34px;border-radius:22px;background:var(--mint);display:grid;grid-template-columns:1fr 1fr;gap:32px}
+    .about p{color:#40534a;margin:0}
+    .about h2{font-size:2rem}
+    footer{background:#142b25;color:#d9e6de;padding:30px 0}
+    .foot{display:flex;justify-content:space-between;gap:20px;align-items:center;flex-wrap:wrap}
+    footer p{margin:0;font-size:.9rem;color:#b9c9bf}
+    footer a{color:#e7f1ea}
+    @media(max-width:760px){.hero{grid-template-columns:1fr;padding:58px 0}.visual{min-height:230px}.grid{grid-template-columns:repeat(2,1fr)}.about{grid-template-columns:1fr}.navlinks{gap:13px;font-size:.85rem}}
+    @media(max-width:430px){.wrap{width:min(100% - 28px,1080px)}.grid{grid-template-columns:1fr}.navlinks a:first-child{display:none}.hero{padding:48px 0}}
   </style>
 </head>
 <body>
-<header><div class="wrap">
-  <div class="eyebrow">Wiredstar · Smart Room Upgrades</div>
-  <h1>Privacy Policy</h1>
-  <p>How Wiredstar handles information when you visit our pages or when our internal tool, PinPilot AI, works with our authorised Pinterest Business account.</p>
-</div></header>
-<main>
-  <p><strong>Effective date:</strong> 1 December 2026</p>
-  <div class="notice"><strong>About this policy:</strong> PinPilot AI is being developed for Wiredstar's own business use. This policy describes the data handling associated with the tool and its planned integrations. Features that have not been enabled are not represented as active.</div>
+<header>
+  <div class="wrap">
+    <nav aria-label="Main navigation">
+      <a class="brand" href="/">WIREDSTAR</a>
+      <div class="navlinks">
+        <a href="#discover">Discover</a>
+        <a href="#about">About</a>
+        <a href="/privacy-policy/">Privacy</a>
+      </div>
+    </nav>
+    <section class="hero">
+      <div>
+        <div class="eyebrow">Smart finds for everyday spaces</div>
+        <h1>Upgrade smart.<br>Spend less.</h1>
+        <p>Thoughtful gadgets, desk setup inspiration and practical room upgrades to make your everyday spaces work better.</p>
+        <a class="button" href="#discover">Explore what we love ↓</a>
+      </div>
+      <div class="visual" role="img" aria-label="A calm, modern workspace inspired by smart desk upgrades">
+        <div class="visual-card">
+          <strong>Make room for better ideas.</strong>
+          <p>Useful tech. Considered setups. Everyday productivity.</p>
+        </div>
+      </div>
+    </section>
+  </div>
+</header>
 
-  <h2>1. Who we are</h2>
-  <p>Wiredstar is a brand focused on desk setups, room upgrades, budget gadgets and productivity accessories. PinPilot AI is an internal tool being developed to help create, organise, schedule and publish content to Wiredstar's Pinterest Business account.</p>
-  <p>For privacy questions, contact <a href="mailto:backup5tbarghya@gmail.com">backup5tbarghya@gmail.com</a>.</p>
+<main class="wrap">
+  <section id="discover">
+    <div class="section-label">What we're about</div>
+    <h2>Small upgrades.<br>Better everyday spaces.</h2>
+    <p class="intro">Wiredstar explores accessible technology and useful accessories for people who want a more organised, comfortable and inspiring space to work, study and create.</p>
+    <div class="grid">
+      <article class="tile"><div class="num">01 / SETUPS</div><h3>Desk setups</h3><p>Ideas for cleaner, more functional work and study spaces.</p></article>
+      <article class="tile"><div class="num">02 / GADGETS</div><h3>Budget gadgets</h3><p>Practical tech finds selected for everyday usefulness.</p></article>
+      <article class="tile"><div class="num">03 / SPACES</div><h3>Room upgrades</h3><p>Simple additions that make a room feel more personal.</p></article>
+      <article class="tile"><div class="num">04 / FOCUS</div><h3>Productivity accessories</h3><p>Tools and accessories for work, learning and creativity.</p></article>
+    </div>
+  </section>
 
-  <h2>2. Information we may process</h2>
-  <p>Depending on the features enabled and permissions granted, PinPilot may process:</p>
-  <ul>
-    <li>Pinterest account and profile identifiers made available by Pinterest's API.</li>
-    <li>Board and Pin information needed to select boards, prepare content, publish Pins and prevent accidental duplicates.</li>
-    <li>OAuth access and refresh tokens used to authorise API requests on the account's behalf.</li>
-    <li>Content supplied for publication, such as Pin titles, descriptions, images, destination URLs and product references.</li>
-    <li>Operational information such as task status, publication identifiers, timestamps and error logs.</li>
-    <li>Product details and affiliate URLs supplied by Wiredstar or retrieved through an enabled Amazon Associates/Creators API connection.</li>
-  </ul>
-  <p>PinPilot does not ask for Pinterest account passwords. Pinterest authorisation is intended to use Pinterest's OAuth process.</p>
+  <section class="about" id="about">
+    <div>
+      <div class="section-label">About Wiredstar</div>
+      <h2>Useful inspiration, without the noise.</h2>
+    </div>
+    <p>Wiredstar is a product-discovery and content brand focused on smart room upgrades, desk setups, budget gadgets and productivity accessories. We share ideas and recommendations to help people discover products that may suit their spaces and routines. Some links may be affiliate links, which means we may earn a commission from qualifying purchases at no additional cost to the buyer.</p>
+  </section>
 
-  <h2>3. How information is used</h2>
-  <p>Information is used to operate Wiredstar's content workflow: retrieve authorised board information, prepare and review marketing content, upload creative assets, publish or schedule Pins where supported, associate product links or tags where eligible, detect duplicates, troubleshoot errors and maintain operational records.</p>
-
-  <h2>4. AI services</h2>
-  <p>PinPilot can send prompts and product or content information to configured AI providers to generate marketing copy and creative prompts. The configured provider may vary. We aim to send only the information needed for the requested generation or review. Do not include sensitive personal information in product or content prompts. Each AI provider's own terms and privacy practices may also apply.</p>
-
-  <h2>5. Pinterest and Amazon services</h2>
-  <p>Pinterest data is accessed only through the permissions granted to the Wiredstar application and the applicable Pinterest API terms. You can revoke an application's access through your Pinterest account settings.</p>
-  <p>Amazon product information and affiliate links may be handled through the Amazon Associates programme and, if access is available and configured, Amazon's Creators API. Amazon and Pinterest are independent services and their own privacy policies and terms apply to their platforms.</p>
-
-  <h2>6. Storage, security and retention</h2>
-  <p>PinPilot is designed to run on infrastructure operated for Wiredstar. Application data may be stored in a local database, application files and logs on that infrastructure. OAuth credentials are intended to be stored as server-side secrets and must not be placed in public source files or shared in support conversations.</p>
-  <p>We retain operational records only for as long as reasonably needed to run the service, maintain publication history, resolve errors and meet applicable obligations. Retention periods and deletion procedures may evolve as implementation is completed.</p>
-
-  <h2>7. Sharing</h2>
-  <p>We do not sell personal information. Information may be transmitted to Pinterest, Amazon or configured AI providers when needed to perform a requested feature. Infrastructure or service providers may process information to support hosting or operation. PinPilot is being developed for Wiredstar's internal business use and is not currently offered as a public multi-customer service.</p>
-
-  <h2>8. Your choices and deletion requests</h2>
-  <p>You may revoke Pinterest authorisation through Pinterest's account settings. To ask about access, correction or deletion of information associated with PinPilot, email <a href="mailto:backup5tbarghya@gmail.com">backup5tbarghya@gmail.com</a> with the subject “Wiredstar Privacy Request”. We will review and respond to requests subject to applicable law and records that must be retained.</p>
-
-  <h2>9. Children's privacy</h2>
-  <p>Wiredstar's content and PinPilot are intended for business use and are not directed to children. We do not knowingly seek to collect children's personal information.</p>
-
-  <h2>10. Changes to this policy</h2>
-  <p>We may update this policy when PinPilot's features or data practices change. The effective date at the top will be updated when a revised policy is published.</p>
-
-  <h2>11. Contact</h2>
-  <p>For privacy questions or requests, contact <a href="mailto:backup5tbarghya@gmail.com">backup5tbarghya@gmail.com</a>.</p>
+  <section class="about" style="margin-top:18px;background:#fff;border:1px solid var(--line)">
+    <div>
+      <div class="section-label">Our workflow</div>
+      <h2>Meet PinPilot AI.</h2>
+    </div>
+    <p>PinPilot AI is an internal content-management tool being developed for Wiredstar. It helps prepare marketing copy and creative briefs, organise campaigns and support our content workflow. Pinterest account access and publishing features are used only where available and authorised. PinPilot AI is not currently offered as a public service.</p>
+  </section>
 </main>
-<footer>© 2026 Wiredstar. All rights reserved.</footer>
+
+<footer>
+  <div class="wrap foot">
+    <div><strong>WIREDSTAR</strong><p>Upgrade smart. Spend less.</p></div>
+    <div><a href="/privacy-policy/">Privacy Policy</a> · <a href="mailto:backup5tbarghya@gmail.com">Contact</a></div>
+    <p>© 2026 Wiredstar. All rights reserved.</p>
+  </div>
+</footer>
 </body>
 </html>
